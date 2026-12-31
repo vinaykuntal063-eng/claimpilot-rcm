@@ -1,5 +1,7 @@
 ﻿# ClaimPilot — Healthcare Revenue Cycle Automation
 
+**Live workspace:** https://vinaykuntal063-eng.github.io/claimpilot-rcm/
+
 An interactive B2B SaaS operations workspace for medical billing and RCM teams. It currently runs with synthetic records and connector-ready workflows so it can be safely configured before real healthcare data is enabled.
 
 ## Included workflows
@@ -24,7 +26,7 @@ An interactive B2B SaaS operations workspace for medical billing and RCM teams. 
 
 The workspace is intentionally dependency-free for easy deployment. Open `index.html` in a browser, or serve the folder with any static web server.
 
-On Windows, double-click **Open ClaimPilot.bat**. Do not double-click `assets\js\main.js`; that file is loaded by the browser from `index.html` and is not a standalone Windows Script Host program.
+On Windows, double-click `index.html` to open it in your browser. Do not double-click `assets\js\main.js`; that file is loaded by the browser from `index.html` and is not a standalone Windows Script Host program.
 
 ```powershell
 # If Python is available
