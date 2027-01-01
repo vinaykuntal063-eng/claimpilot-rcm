@@ -1,6 +1,7 @@
 ﻿const $ = (s, root=document) => root.querySelector(s);
 const $$ = (s, root=document) => [...root.querySelectorAll(s)];
-const toast = (message) => { const el=$('#toast'); $('.toast span',el).textContent=message; el.classList.add('show'); setTimeout(()=>el.classList.remove('show'),2600); };
+let toastTimer;
+const toast = (message) => { const el=$('#toast'); $('.toast span',el).textContent=message; clearTimeout(toastTimer); el.classList.add('show'); toastTimer=setTimeout(()=>el.classList.remove('show'),2600); };
 const iconRefresh = () => { if(window.lucide) lucide.createIcons(); };
 
 const pageNames = {overview:'Overview',documents:'Document processing',validation:'Claim validation',denials:'Denial analysis',appeals:'Appeal drafts',followup:'Follow-up queue',roi:'ROI & cost savings',audit:'Audit trail'};
@@ -24,8 +25,8 @@ $('#modalBackdrop').addEventListener('click',e=>{if(e.target.id==='modalBackdrop
 function showUploadResult(name='Claim_CLM-10482.pdf') {
   $('#documentResult').classList.remove('hidden');
   const subtitle=$('#documentResult .card-head p');
-  subtitle.innerHTML=`<span class="tag success">98% confidence</span> ${name} · Processed just now`;
-  toast('Document extracted — 18 fields identified');
+  subtitle.innerHTML=`<span class="tag simulated">Demo preview</span> ${name} · sample fields shown`;
+  toast('Sample extraction preview loaded — no OCR was performed');
   iconRefresh();
 }
 $('#uploadBtn').addEventListener('click',()=>$('#fileInput').click());

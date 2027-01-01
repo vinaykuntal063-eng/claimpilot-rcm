@@ -1,0 +1,16 @@
+claim_id,patient_name,payer,member_id,provider_name,provider_npi,date_of_service,cpt_code,icd10_code,billed_amount,line_items_total,prior_auth_required,prior_auth_on_file,eligibility_status,days_since_service,claim_status,denial_code,denial_reason
+CLM-20401,Maya Patel,Northstar Health Plan,MEM-20401-01,Dr. Maya Patel,1234567893,2024-09-16,99214,E11.9,185.00,185.00,No,No,Active,12,Ready to submit,,
+CLM-20402,Aaron Lee,Aetna Commercial,MEM-20402-04,Dr. Aaron Lee,1467829036,2024-09-18,99213,I10,140.00,140.00,No,No,Active,8,Ready to submit,,
+CLM-20403,Sofia Nguyen,United Healthcare,MEM-20403-07,Dr. Sofia Nguyen,1283391047,2024-09-20,99214,J06.9,210.00,210.00,No,No,Active,15,Denied,CO-29,The time limit for filing has expired.
+CLM-20404,Ethan Brooks,Cigna Commercial,,Dr. Maya Patel,1234567893,2024-09-22,99215,R10.9,260.00,260.00,No,No,Active,10,Ready to submit,,
+CLM-20405,Priya Shah,BlueCross Midwest,MEM-20405-12,Dr. Aaron Lee,1467829031,2024-09-23,99214,M54.5,175.00,175.00,No,No,Active,9,Ready to submit,,
+CLM-20406,Marcus Reed,Northstar Health Plan,MEM-20406-15,Dr. Sofia Nguyen,1283391047,2024-09-24,99213,E1.9,150.00,150.00,No,No,Active,7,Ready to submit,,
+CLM-20407,Lena Ortiz,Aetna Commercial,MEM-20407-18,Dr. Maya Patel,1234567893,2024-09-25,9921,I10,120.00,120.00,No,No,Active,6,Ready to submit,,
+CLM-20408,Daniel Kim,United Healthcare,MEM-20408-21,Dr. Aaron Lee,1467829036,2024-09-26,99214,E11.65,195.00,195.00,No,No,Inactive,5,Ready to submit,,
+CLM-20409,Grace Turner,BlueCross Midwest,MEM-20409-24,Dr. Sofia Nguyen,1283391047,2024-09-27,70553,R51.9,1150.00,1150.00,Yes,No,Active,10,Ready to submit,,
+CLM-20410,Omar Hassan,Cigna Commercial,MEM-20410-27,Dr. Maya Patel,1234567893,2023-08-22,97110,M54.5,95.00,95.00,No,No,Active,400,Ready to submit,,
+CLM-20411,Nina Patel,Northstar Health Plan,MEM-20411-30,Dr. Aaron Lee,1467829036,2024-09-20,99214,J06.9,180.00,180.00,No,No,Active,11,Denied,CO-16,Claim lacks information needed for adjudication.
+CLM-20412,Nina Patel,Northstar Health Plan,MEM-20411-30,Dr. Aaron Lee,1467829036,2024-09-20,99214,J06.9,180.00,180.00,No,No,Active,11,Ready to submit,,
+CLM-20413,Lucas Meyer,Aetna Commercial,MEM-20413-33,Dr. Sofia Nguyen,1283391047,2024-09-29,99213,S93.4,240.00,210.00,No,No,Active,3,Ready to submit,,
+CLM-20414,Hannah Cole,United Healthcare,MEM-20414-36,Dr. Maya Patel,1234567893,2024-09-15,90834,F41.1,130.00,130.00,No,No,Active,20,Denied,CO-97,The benefit for this service is included in the payment/allowance for another service or procedure that has already been adjudicated.
+CLM-20415,Robert Evans,Cigna Commercial,MEM-20415-39,Dr. Aaron Lee,1467829036,2024-09-12,27447,M17.11,6800.00,6800.00,Yes,No,Active,25,Ready to submit,,
